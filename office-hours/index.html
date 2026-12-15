@@ -3,16 +3,16 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Bryan Woods: advising startups on AI engineering, agents, and SOC 2</title>
-<meta name="description" content="Bryan Woods works with a small number of founders and engineering leaders at a time on AI engineering and agent workflows, SOC 2 for startups, telling real shifts from hype, and running lean.">
+<title>Office hours with Bryan Woods</title>
+<meta name="description" content="Every Friday Bryan Woods keeps a free half hour open to talk shop with founders and builders: AI agents, SOC 2 for startups, real shifts versus hype, and running lean.">
 <link rel="canonical" href="https://www.bryanwoods4e.com/office-hours/">
 <meta name="color-scheme" content="light dark">
 <meta name="theme-color" content="#F7F4EE" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#141413" media="(prefers-color-scheme: dark)">
 
 <meta property="og:type" content="profile">
-<meta property="og:title" content="Bryan Woods: advising startups on AI engineering">
-<meta property="og:description" content="For founders and engineering leaders who are stuck: AI engineering, agents that ship, SOC 2 for startups, and running lean.">
+<meta property="og:title" content="Office hours with Bryan Woods">
+<meta property="og:description" content="A free half hour every Friday to talk shop with founders and builders.">
 <meta property="og:url" content="https://www.bryanwoods4e.com/office-hours/">
 <meta property="og:image" content="https://www.bryanwoods4e.com/office-hours/og.png">
 <meta property="og:image:width" content="1200">
@@ -50,8 +50,7 @@
     --muted: #6E6A63;
     --accent: #E0533D;
     --rule: color-mix(in srgb, var(--ink) 14%, transparent);
-    --field: #FFFDF9;
-    --serif: "Fraunces", Georgia, serif;
+      --serif: "Fraunces", Georgia, serif;
     --sans: "Inter", system-ui, -apple-system, sans-serif;
     --mono: "JetBrains Mono", ui-monospace, Menlo, monospace;
   }
@@ -60,7 +59,6 @@
       --paper: #141413;
       --ink: #ECE8E1;
       --muted: #A39E95;
-      --field: #1D1C1A;
     }
   }
 
@@ -107,9 +105,8 @@
   .stats li:not(:last-child)::after { content: "·"; color: var(--accent); font-weight: 500; margin: 0 0.6em; }
   .stats b { color: var(--ink); font-weight: 500; }
 
-  .help { list-style: none; margin: 0; padding: 0; counter-reset: help; }
-  .help li { counter-increment: help; position: relative; padding-left: 2.5rem; margin-bottom: 1.75rem; }
-  .help li::before { content: counter(help, decimal-leading-zero); position: absolute; left: 0; top: 0.15rem; font: 500 0.8125rem var(--mono); color: var(--accent); }
+  .help { list-style: none; margin: 0; padding: 0; }
+  .help li { margin-bottom: 1.75rem; }
   .help p { margin: 0; }
 
   .writing { list-style: none; margin: 0; padding: 0; }
@@ -117,22 +114,11 @@
   .writing time { font: 400 0.8125rem var(--mono); color: var(--muted); white-space: nowrap; }
   .todo { color: var(--muted); font-style: italic; }
 
-  form { display: grid; gap: 1.1rem; margin-top: 1.75rem; }
-  label { display: block; font-weight: 500; font-size: 0.9375rem; margin-bottom: 0.35rem; }
-  .optional { font-weight: 400; color: var(--muted); }
-  input, textarea {
-    width: 100%; font: inherit; color: var(--ink); background: var(--field);
-    border: 1px solid color-mix(in srgb, var(--ink) 28%, transparent); border-radius: 6px; padding: 0.65rem 0.8rem;
+  .book {
+    display: inline-block; margin: 0.75rem 0 1.25rem; font: 600 1rem var(--sans); color: var(--paper); background: var(--ink);
+    border-radius: 6px; padding: 0.75rem 1.4rem; text-decoration: none;
   }
-  textarea { min-height: 7rem; resize: vertical; }
-  input:focus-visible, textarea:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; border-color: transparent; }
-  .gotcha { position: absolute; left: -9999px; }
-  button {
-    justify-self: start; font: 600 1rem var(--sans); color: var(--paper); background: var(--ink);
-    border: 0; border-radius: 6px; padding: 0.75rem 1.4rem; cursor: pointer;
-  }
-  button:hover:enabled { background: var(--accent); color: #1C1B19; }
-  button:disabled { opacity: 0.45; cursor: not-allowed; }
+  .book:hover { background: var(--accent); color: #1C1B19; }
   .note { margin: 0; color: var(--muted); font-size: 0.9375rem; }
 
   footer { width: min(37.5rem, 100% - 2.5rem); padding: 2rem 0 3rem; margin: 0 auto; border-top: 1px solid var(--rule); font: 400 0.8125rem var(--mono); color: var(--muted); display: flex; flex-wrap: wrap; gap: 0.5rem 1.5rem; }
@@ -149,10 +135,10 @@
     </figure>
     <div>
       <h1>Bryan Woods</h1>
-      <p class="tagline">An engineer and founder who likes getting people unstuck.</p>
+      <p class="tagline">An engineer and founder who likes talking shop.</p>
     </div>
     <div class="intro">
-      <p>I've built software for twenty years. I spent ten of them as co-founder and CTO of a company that helped create a new industry. Hundreds of millions of dollars have moved through systems I built. Along the way I've hit most of the walls founders and engineering leaders hit. If you're up against one now, <a href="#office-hours">write to me</a>. Most problems look smaller once you talk to someone who has seen them before.</p>
+      <p>I've built software for twenty years. I spent ten of them as co-founder and CTO of a company that helped create a new industry, and now I run engineering at Arlo. I like meeting people who are building things, so every Friday I keep a half hour open to talk shop. It's free, and it's not a sales call in either direction. <a href="#office-hours">Grab a slot</a> and bring whatever you're working on.</p>
       <ul class="stats" aria-label="Background in numbers">
         <li><b>$150M</b> raised</li>
         <li><b>Hundreds of millions</b> in premium processed</li>
@@ -163,25 +149,25 @@
   </header>
 
   <section aria-labelledby="help">
-    <h2 id="help">Things I can help with</h2>
-    <ol class="help">
+    <h2 id="help">Things I like talking about</h2>
+    <ul class="help">
       <li>
-        <h3>Getting agents to ship, not just type.</h3>
-        <p>Most teams are stuck at "Claude writes the code." The next step is a closed loop. Agents write the code and prove it works. Fast, reliable CI checks every change. Cautious rules decide what can merge without a person. Production watches for regressions and reverts them on its own. At Arlo I built that software factory, and it lets our very small team ship hundreds of PRs a week. I can help you find your team's next step.</p>
+        <h3>Agents that ship code.</h3>
+        <p>Most teams are stuck at "Claude writes the code." I like talking about what comes next. Agents write the code and prove it works. Fast CI checks every change. Careful rules decide what can merge without a person. Production watches for regressions and reverts them on its own. At Arlo our very small team ships hundreds of PRs a week this way, and I'm always curious how other teams are doing it.</p>
       </li>
       <li>
-        <h3>SOC 2 and security, when you actually need them.</h3>
-        <p>Most founders asking about SOC 2 need a 30-minute conversation more than a 6-month project. I've served as a CISO. I can help you decide whether you need it yet. If you do, I can help you get it done without stalling your roadmap.</p>
+        <h3>SOC 2 and security for startups.</h3>
+        <p>I've served as a CISO. Most founders asking about SOC 2 need a 30-minute conversation more than a 6-month project, and Friday is a good time for that conversation.</p>
       </li>
       <li>
         <h3>Telling real shifts from hype.</h3>
-        <p>I believe in <a href="https://boringtechnology.club/">boring technology</a>. I skipped NoSQL-for-everything, and I never put anything on the blockchain. I did go all in on agents. I can help you sort what's worth adopting now from what you can safely ignore.</p>
+        <p>I believe in <a href="https://boringtechnology.club/">boring technology</a>. I skipped NoSQL-for-everything, and I never put anything on the blockchain. I did go all in on agents. I'm always happy to talk through what's worth adopting now and what you can safely ignore.</p>
       </li>
       <li>
         <h3>Buying a struggling startup, and running lean after.</h3>
-        <p>Rhino acquired Jetty while I was there. I've scaled a company to 350 people and run it with 60. I know which is harder, and what AI changes about both.</p>
+        <p>Rhino acquired Jetty while I was there. I've scaled a company to 350 people and run it with 60. I know which is harder, and I have a lot of thoughts on what AI changes about both.</p>
       </li>
-    </ol>
+    </ul>
   </section>
 
   <section aria-labelledby="writing">
@@ -202,20 +188,12 @@
   </section>
 
   <section id="office-hours" aria-labelledby="oh">
-    <h2 id="oh">Working together</h2>
-    <p>Some problems take one conversation. Most take a few weeks of working side by side. I work with a small number of teams at a time, usually as an advisor to the founder or the engineering lead.</p>
-    <p>Tell me what you're building and where you're stuck. I read every note. If it's a good fit, we'll set up a call and figure out what working together looks like.</p>
-    <form action="https://formspree.io/f/FORMSPREE_FORM_ID" method="POST">
-      <input type="hidden" name="_subject" value="Working together: a new note">
-      <div class="gotcha" aria-hidden="true"><label for="gotcha">Leave this empty</label><input id="gotcha" type="text" name="_gotcha" tabindex="-1" autocomplete="off"></div>
-      <div><label for="name">Name</label><input id="name" name="name" type="text" autocomplete="name" required></div>
-      <div><label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email" required></div>
-      <div><label for="building">What are you building?</label><textarea id="building" name="building" rows="3" required></textarea></div>
-      <div><label for="stuck">Where are you stuck?</label><textarea id="stuck" name="stuck" rows="4" required></textarea></div>
-      <div><label for="outcome">What would a good outcome look like? <span class="optional">(optional)</span></label><textarea id="outcome" name="outcome" rows="3"></textarea></div>
-      <button type="submit" disabled>Start a conversation</button>
-      <p class="note">The form opens soon. Until then, email me at <a href="mailto:bryanwoods4e@gmail.com">bryanwoods4e@gmail.com</a>.</p>
-    </form>
+    <h2 id="oh">Office hours</h2>
+    <p>Every Friday I keep one half hour open for entrepreneurs, founders, engineers and anyone else who is building something. I just like meeting people and talking shop. I won't pitch you anything or send you an invoice.</p>
+    <p>Since it's just for talking shop, please don't book it to sell me something. I'd rather keep the slot open for someone who's building.</p>
+    <p>When you book, tell me a little about what you're building so I can come ready. If this Friday is taken, grab the next one.</p>
+    <a class="book" href="mailto:bryanwoods4e@gmail.com?subject=Office%20hours">Book a Friday slot</a>
+    <p class="note">Or email me at <a href="mailto:bryanwoods4e@gmail.com">bryanwoods4e@gmail.com</a>.</p>
   </section>
 </main>
 <footer>
